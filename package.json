@@ -1,0 +1,32 @@
+{
+  "name": "ecommerce",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "workspaces": [
+    "backend",
+    "admin"
+  ],
+  "scripts": {
+    "build": "npm install && npm run build -w admin",
+    "start": "NODE_ENV=production npm run start -w backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NashOppong/Expo-ecommerce.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NashOppong/Expo-ecommerce/issues"
+  },
+  "homepage": "https://github.com/NashOppong/Expo-ecommerce#readme",
+  "optionalDependencies": {
+    "@rollup/rollup-linux-x64-gnu": "^4.57.1"
+  }
+}
